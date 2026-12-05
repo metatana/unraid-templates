@@ -30,7 +30,14 @@ Use **Read/Write** on media so MetaTana can rename files and write artwork, or *
 without changing anything. Unraid share paths are case-sensitive.
 
 MetaTana publishes `stable` and versioned tags — there is no `latest` tag. Leave the Docker **User**
-override and **Extra Parameters** blank.
+override blank. Keep the template's **Extra Parameters** (`--restart unless-stopped --health-cmd
+/usr/local/bin/metatana-health`): the restart policy brings MetaTana back after a crash or a refused
+upgrade, and the health check waits while MetaTana upgrades its library.
+
+**Group Read** (`METATANA_DATA_GROUP_READ`, advanced, off by default): MetaTana keeps App Data readable
+only by its own user. Set it to `1` only when a backup job running as the `PGID` group must read App
+Data; that group can then also read the saved provider keys and sign-ins, which are plain text in a
+container.
 
 ## Support
 
