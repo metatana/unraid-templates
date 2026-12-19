@@ -11,6 +11,6 @@ MetaTana is local-first, metadata-only, and downloader-agnostic. It works with P
 
 **Unraid setup guide:** https://metatana.com/install/unraid
   </Profile>
-  <Icon>https://metatana.com/catalog/icon-512.png</Icon>
+  <Icon>https://raw.githubusercontent.com/metatana/unraid-templates/main/images/maintainer-icon.png</Icon>
   <WebPage>https://metatana.com</WebPage>
 </CommunityApplications>
